@@ -1,2 +1,11 @@
-# hello-github
-My first Github repository
+# Hello GitHub
+
+这是我的第一个 GitHub 仓库。
+我正在学习如何保存和分享自己的项目。
+
+## 我在关注什么
+- 全球 AI 发展：大模型、芯片算力、机器人、政策与应用
+- 每天早上看一份 AI 简报，把最值得记的一条写在这里
+
+## 学习日志
+- 2026-12-30：创建第一个仓库，学会编辑 README 并完成第一次 Commit
